@@ -1,0 +1,20 @@
+[project]
+name = "message-masterr"
+version = "0.1.0"
+description = "接收 LINE 轉傳的文件電子檔，進行資料核對、審查、擷取、以範本建檔與修正"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
